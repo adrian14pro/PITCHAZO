@@ -10,25 +10,25 @@ const players = [
 
     {
         month: "SEPTEMBER",
-        name: "Raphinha",
+        name: "Lamine Yamal",
         club: "Barcelona",
-        position: "ST",
-        image: "RAPHINHAPOTM.jpeg"
+        position: "RW",
+        image: "Вопрос.jpg"
     },
 
     {
         month: "OCTOBER",
-        name: "?",
-        club: "?",
-        position: "?",
+        name: "Désiré Doué",
+        club: "Paris Saint-Germain",
+        position: "RW",
         image: "Вопрос.jpg"
     },
 
     {
         month: "NOVEMBER",
-        name: "?",
-        club: "?",
-        position: "?",
+        name: "Kylian Mbappé",
+        club: "Real Madrid",
+        position: "ST",
         image: "Вопрос.jpg"
     },
 
