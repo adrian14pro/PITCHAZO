@@ -13,7 +13,7 @@ const players = [
         name: "Lamine Yamal",
         club: "Barcelona",
         position: "RW",
-        image: "Вопрос.jpg"
+        image: "lamine.webp"
     },
 
     {
@@ -21,7 +21,7 @@ const players = [
         name: "Désiré Doué",
         club: "Paris Saint-Germain",
         position: "RW",
-        image: "Вопрос.jpg"
+        image: "doue.webp"
     },
 
     {
@@ -29,7 +29,7 @@ const players = [
         name: "Kylian Mbappé",
         club: "Real Madrid",
         position: "ST",
-        image: "Вопрос.jpg"
+        image: "mbappe.webp"
     },
 
     {
