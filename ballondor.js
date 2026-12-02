@@ -40,8 +40,8 @@ countryFlag:"🇫🇷",
 club:"Bayern Munich",
 clubFlag:"🇩🇪",
 position:"RW",
-goals:17,
-assists:8
+goals:18,
+assists:9
 },
 {
 rank:5,
